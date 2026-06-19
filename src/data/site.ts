@@ -7,8 +7,9 @@ export const brand = {
   quoteLabel: "Get a Quote",
 };
 
-export const calendlyBookingUrl = "https://calendly.com/podcast_kmb/catch-up?month=2026-06";
-export const calendlyEmbedUrl = `${calendlyBookingUrl}&embed_domain=plistic.media&embed_type=Inline`;
+export const calendlyBookingUrl = "https://calendly.com/kayla-megan-burns/30min";
+const calendlyEmbedSeparator = calendlyBookingUrl.includes("?") ? "&" : "?";
+export const calendlyEmbedUrl = `${calendlyBookingUrl}${calendlyEmbedSeparator}embed_domain=plistic.media&embed_type=Inline`;
 export const bookingPagePath = "/book";
 
 export const launchOffer = {
